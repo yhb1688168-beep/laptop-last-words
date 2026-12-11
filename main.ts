@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const line = "Tell no one what you searched at 3 a.m. I'm taking it with me. You're welcome.";
+const line = "I die keeping your 3 a.m. searches and 47 tabs secret. Incognito was a lie; final_FINAL_v2 was never final.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
